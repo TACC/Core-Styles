@@ -8,8 +8,15 @@
     text-transform: uppercase;
 }
 
+/* No longer the lead-paragraph look (SEE trumps/u-lead.css, use `.lead` for that): a
+smaller/lighter h2 than v2 read as "less important" to designers. */
 @define-mixin heading-2 {
-    @mixin lead;
+    font-size: var(--global-font-size--x-large);
+    font-weight: var(--black);
+    color: inherit;
+
+    margin-top: 0;
+    margin-bottom: 20px;
 }
 
 @define-mixin heading-3 {
@@ -20,18 +27,19 @@
     margin-bottom: 20px; /* rounded from design 17px */
 }
 
-/* WARNING: No design available; these are just developer guesswork */
+/* WARNING: No design available; these are just developer guesswork, kept
+above body size (except heading-6) since a same-size-as-body heading read as
+"less important" to designers. No size token sits between medium (body) and
+large, so heading-4/5 use literal values. */
 @define-mixin heading-4 {
-    font-size: var(--global-font-size--medium);
+    font-size: 1.6rem;
     font-weight: var(--bold);
 }
-
-/* To deter use of "smaller" headings by making them match body font */
 @define-mixin heading-5 {
-    font-size: inherit;
-    font-weight: var(--normal);
+    font-size: 1.5rem;
+    font-weight: var(--bold);
 }
 @define-mixin heading-6 {
     font-size: inherit;
-    font-weight: var(--normal);
+    font-weight: var(--bold);
 }

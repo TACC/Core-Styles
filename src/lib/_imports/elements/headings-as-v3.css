@@ -1,17 +1,18 @@
+@import url("../tools/x-headings.css");
 @import url("../tools/x-headings--cms.css");
 
 /*
-Preview of Core-Styles v3's planned heading redesign, once <h2> stops
-carrying the lead-paragraph look (SEE trumps/u-lead.css, use `.lead`).
-<h1> is unchanged. Every other level is no smaller and no lighter than
-its v2 counterpart, because a size/weight shift down read as "less
-important" to designers. Known caveat: sizes below <h3> are developer
-guesswork (no design available), kept above body size (14px) except <h6>.
+Preview of Core-Styles v3's planned heading redesign: same heading-N mixins
+elements/headings--cms.css uses, so this preview can never drift from what
+v3 actually renders. <h1> is unchanged; heading-2 through heading-6 carry
+the redesign (SEE x-headings--cms.css for what changed and why).
+
+heading-3 and heading-1 set their own margin; heading-4/5/6 don't (no design
+calls for one), so they fall back here to Bootstrap's default like they
+would under elements/headings--cms.css's `@mixin heading--margins-bootstrap`.
 */
-h2 { font-size: var(--global-font-size--x-large); font-weight: var(--black); color: inherit; margin-top: 0; margin-bottom: 20px; }
-h3 { font-size: var(--global-font-size--large); font-weight: var(--black); margin-top: 0; margin-bottom: 0.5rem; }
-/* No size token sits between medium (body) and large, so use literals. */
-h4 { font-size: 1.6rem; font-weight: var(--bold); }
-h5 { font-size: 1.5rem; font-weight: var(--bold); }
-/* Same size as body, bold, so it stays distinct from plain text. */
-h6 { font-size: inherit; font-weight: var(--bold); }
+h2 { @mixin heading-2; }
+h3 { @mixin heading-3; }
+h4 { @mixin heading-4; @mixin heading--margins-bootstrap; }
+h5 { @mixin heading-5; @mixin heading--margins-bootstrap; }
+h6 { @mixin heading-6; @mixin heading--margins-bootstrap; }

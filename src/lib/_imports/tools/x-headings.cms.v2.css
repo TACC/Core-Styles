@@ -18,8 +18,26 @@ silently start rendering v3's new look instead.
     @mixin heading--margins-bootstrap;
 }
 @define-mixin heading-1--v2 { @mixin heading-1; }
-@define-mixin heading-2--v2 { @mixin heading-2; }
+/* heading-2 changed (dropped the lead look): frozen here to v2's original values. */
+@define-mixin heading-2--v2 {
+    color: var(--global-color-accent--secondary);
+    font-size: var(--global-font-size--x-large);
+    font-weight: var(--black);
+
+    margin-top: 0px;
+    margin-bottom: 30px;
+}
 @define-mixin heading-3--v2 { @mixin heading-3; }
-@define-mixin heading-4--v2 { @mixin heading-4; }
-@define-mixin heading-5--v2 { @mixin heading-5; }
-@define-mixin heading-6--v2 { @mixin heading-6; }
+/* heading-4/5/6 changed (scaled up): frozen here to v2's original values. */
+@define-mixin heading-4--v2 {
+    font-size: var(--global-font-size--medium);
+    font-weight: var(--bold);
+}
+@define-mixin heading-5--v2 {
+    font-size: inherit;
+    font-weight: var(--normal);
+}
+@define-mixin heading-6--v2 {
+    font-size: inherit;
+    font-weight: var(--normal);
+}
