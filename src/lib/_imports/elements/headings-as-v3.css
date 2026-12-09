@@ -2,17 +2,37 @@
 @import url("../tools/x-headings--cms.css");
 
 /*
-Preview of Core-Styles v3's planned heading redesign: same heading-N mixins
-elements/headings--cms.css uses, so this preview can never drift from what
-v3 actually renders. <h1> is unchanged; heading-2 through heading-6 carry
-the redesign (SEE x-headings--cms.css for what changed and why).
+Preview of Core-Styles v3's planned heading redesign. <h1> is unchanged.
+h3 reuses the live heading-3 mixin (this redesign doesn't touch it); h2,
+h4, h5 and h6 instead carry literal copies of the redesign's values rather
+than calling heading-2/4/5/6 directly, because those mixins also back the
+live default bundle (core-styles.cms.css -> elements/headings--cms.css)
+that real v2-markup sites load today. Calling them here would silently
+change every such site's real heading-2/4/5/6 before this redesign ships.
 
-heading-3 and heading-1 set their own margin; heading-4/5/6 don't (no design
-calls for one), so they fall back here to Bootstrap's default like they
-would under elements/headings--cms.css's `@mixin heading--margins-bootstrap`.
+heading-3 sets its own margin; heading-2/4/5/6 don't (no design calls for
+one on 4/5/6, and heading-2 here intentionally skips heading-2's upstream
+margin-30px to match the others), so they fall back here to Bootstrap's
+default like they would under elements/headings--cms.css's
+`@mixin heading--margins-bootstrap`.
 */
-h2 { @mixin heading-2; }
+h2 {
+    font-size: var(--global-font-size--x-large);
+    font-weight: var(--black);
+    color: inherit;
+}
 h3 { @mixin heading-3; }
-h4 { @mixin heading-4; @mixin heading--margins-bootstrap; }
-h5 { @mixin heading-5; @mixin heading--margins-bootstrap; }
-h6 { @mixin heading-6; @mixin heading--margins-bootstrap; }
+h4 {
+    font-size: inherit;
+    font-weight: var(--bold);
+}
+h5 {
+    font-size: inherit;
+    font-weight: var(--medium);
+}
+/* No weight lighter than --normal exists, so h6 ends up matching body text. */
+h6 {
+    font-size: inherit;
+    font-weight: var(--normal);
+}
+h2, h4, h5, h6 { @mixin heading--margins-bootstrap; }
