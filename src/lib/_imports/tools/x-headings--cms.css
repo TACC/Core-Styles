@@ -27,19 +27,19 @@ smaller/lighter h2 than v2 read as "less important" to designers. */
     margin-bottom: 20px; /* rounded from design 17px */
 }
 
-/* WARNING: No design available; these are just developer guesswork, kept
-above body size (except heading-6) since a same-size-as-body heading read as
-"less important" to designers. No size token sits between medium (body) and
-large, so heading-4/5 use literal values. */
+/* WARNING: No design available; these are just developer guesswork. No size
+token sits between medium (body) and large, so heading-4/5/6 share body size
+(`inherit`) and are told apart from each other, heaviest first, by weight. */
 @define-mixin heading-4 {
-    font-size: 1.6rem;
+    font-size: inherit;
     font-weight: var(--bold);
 }
 @define-mixin heading-5 {
-    font-size: 1.5rem;
-    font-weight: var(--bold);
+    font-size: inherit;
+    font-weight: var(--medium);
 }
+/* No weight lighter than --normal exists, so heading-6 ends up matching body text. */
 @define-mixin heading-6 {
     font-size: inherit;
-    font-weight: var(--bold);
+    font-weight: var(--normal);
 }
