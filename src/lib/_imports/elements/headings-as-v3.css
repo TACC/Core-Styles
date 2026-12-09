@@ -1,16 +1,38 @@
+@import url("../tools/x-headings.css");
 @import url("../tools/x-headings--cms.css");
 
 /*
-Preview of Core-Styles v3's planned heading redesign, once <h2> stops
-carrying the lead-paragraph look (SEE trumps/u-lead.css): every level
-below h1 shifts down to the next level's current look. Known caveat,
-still under review: this leaves v3's h5 unstyled, since v2's h6 already
-has no distinct look of its own.
+Preview of Core-Styles v3's planned heading redesign. <h1> is unchanged.
+h3 reuses the live heading-3 mixin (this redesign doesn't touch it); h2,
+h4, h5 and h6 instead carry literal copies of the redesign's values rather
+than calling heading-2/4/5/6 directly, because those mixins also back the
+live default bundle (core-styles.cms.css -> elements/headings--cms.css)
+that real v2-markup sites load today. Calling them here would silently
+change every such site's real heading-2/4/5/6 before this redesign ships.
+
+heading-3 sets its own margin; heading-2/4/5/6 don't (no design calls for
+one on 4/5/6, and heading-2 here intentionally skips heading-2's upstream
+margin-30px to match the others), so they fall back here to Bootstrap's
+default like they would under elements/headings--cms.css's
+`@mixin heading--margins-bootstrap`.
 */
-h2 { @mixin heading-3; color: inherit; }
-/* heading-4 sets no margin; mimic Bootstrap 4/5 Reboot's heading margin (their only source of one) so this matches what h4 actually renders as today, not a raw un-authored browser default. */
-h3 { @mixin heading-4; margin-top: 0; margin-bottom: 0.5rem; }
-/* Distinct from h3 (bold) without exceeding v3's design voice: same size as body, just medium weight. */
-h4 { font-size: inherit; font-weight: var(--medium); }
-h5 { @mixin heading-6; }
-h6 { @mixin heading-6; }
+h2 {
+    font-size: var(--global-font-size--x-large);
+    font-weight: var(--black);
+    color: inherit;
+}
+h3 { @mixin heading-3; }
+h4 {
+    font-size: inherit;
+    font-weight: var(--bold);
+}
+h5 {
+    font-size: inherit;
+    font-weight: var(--medium);
+}
+/* No weight lighter than --normal exists, so h6 ends up matching body text. */
+h6 {
+    font-size: inherit;
+    font-weight: var(--normal);
+}
+h2, h4, h5, h6 { @mixin heading--margins-bootstrap; }
