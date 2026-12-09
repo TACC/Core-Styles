@@ -1,6 +1,9 @@
 /*
 Collapse (Bootstrap 5)
 
+Port only the Bootstrap 5 collapse styles that the XRAS projects browser (`@xras/projects-browser`) needs in Core-CMS-Port.
+
+- [React Bootstrap: Collapse](https://react-bootstrap.github.io/docs/utilities/transitions/#collapse)
 - [Bootstrap 5: Collapse](https://getbootstrap.com/docs/5.3/components/collapse/)
 
 Styleguide Component.Bootstrap5.Collapse

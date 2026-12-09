@@ -1,10 +1,13 @@
 /*
 Accordion (Bootstrap 5)
 
+Port only the Bootstrap 5 accordion styles that the XRAS projects browser (`@xras/projects-browser`) needs in Core-CMS-Port.
+
 Requires [Bootstrap 5 Collapse](./bootstrap5--collapse.css).
 Color, border, and radius variables fall back to Bootstrap 5 defaults,
 so this works where Bootstrap 5 root variables are not loaded.
 
+- [React Bootstrap: Accordion](https://react-bootstrap.github.io/docs/components/accordion/)
 - [Bootstrap 5: Components: Accordion](https://getbootstrap.com/docs/5.3/components/accordion/)
 
 Styleguide Component.Bootstrap5.Accordion

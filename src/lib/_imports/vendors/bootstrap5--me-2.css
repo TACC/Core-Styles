@@ -1,6 +1,8 @@
 /*
 Utility `.me-2` (Bootstrap 5)
 
+Port only the Bootstrap 5 `.me-2` utility that the XRAS projects browser (`@xras/projects-browser`) needs in Core-CMS-Port.
+
 - [Bootstrap 5: Utilities](https://getbootstrap.com/docs/5.3/utilities/spacing/)
 
 Styleguide Component.Bootstrap5.Utilities.Margin
