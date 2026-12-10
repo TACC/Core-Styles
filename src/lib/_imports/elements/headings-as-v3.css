@@ -10,16 +10,14 @@ live default bundle (core-styles.cms.css -> elements/headings--cms.css)
 that real v2-markup sites load today. Calling them here would silently
 change every such site's real heading-2/4/5/6 before this redesign ships.
 
-heading-3 sets its own margin; heading-2/4/5/6 don't (no design calls for
-one on 4/5/6, and heading-2 here intentionally skips heading-2's upstream
-margin-30px to match the others), so they fall back here to Bootstrap's
-default like they would under elements/headings--cms.css's
-`@mixin heading--margins-bootstrap`.
+h3 keeps the margin from heading-3. h2, h4, h5 and h6 use Bootstrap's
+default margins, with a larger bottom margin for h2.
 */
 h2 {
     font-size: var(--global-font-size--x-large);
     font-weight: var(--black);
     color: inherit;
+    margin-bottom: 1rem;
 }
 h3 { @mixin heading-3; }
 h4 {
@@ -35,4 +33,4 @@ h6 {
     font-size: inherit;
     font-weight: var(--normal);
 }
-h2, h4, h5, h6 { @mixin heading--margins-bootstrap; }
+h4, h5, h6 { @mixin heading--margins-bootstrap; }
