@@ -17,6 +17,7 @@ h2 {
     font-size: var(--global-font-size--x-large);
     font-weight: var(--black);
     color: inherit;
+    margin-bottom: 1rem;
 }
 h3 { @mixin heading-3; }
 h4 {
@@ -32,5 +33,4 @@ h6 {
     font-size: inherit;
     font-weight: var(--normal);
 }
-h2, h4, h5, h6 { @mixin heading--margins-bootstrap; }
-h2 { margin-bottom: 1rem; }
+h4, h5, h6 { @mixin heading--margins-bootstrap; }
