@@ -7,3 +7,34 @@ variants:
         - ../../assets/trumps/u-hide.css
         - ../../assets/vendors/bootstrap5--border-spinner.css
         - ../../assets/components/bootstrap5.border-spinner.css
+  - name: collapse
+    status: prototype
+    context:
+      shouldLoadBootstrap5: true
+      supportStyles:
+        - ../../assets/vendors/bootstrap5--collapse.css
+  - name: accordion
+    status: prototype
+    context:
+      shouldLoadBootstrap5: true
+      supportStyles:
+        - ../../assets/vendors/bootstrap5--collapse.css
+        - ../../assets/vendors/bootstrap5--accordion.css
+  - name: me-2
+    status: prototype
+    context:
+      shouldLoadBootstrap5: true
+      supportStyles:
+        - ../../assets/vendors/bootstrap5--me-2.css
+  - name: fw-bold
+    status: prototype
+    context:
+      shouldLoadBootstrap5: true
+      supportStyles:
+        - ../../assets/vendors/bootstrap5--fw-bold.css
+  - name: fst-italic
+    status: prototype
+    context:
+      shouldLoadBootstrap5: true
+      supportStyles:
+        - ../../assets/vendors/bootstrap5--fst-italic.css
