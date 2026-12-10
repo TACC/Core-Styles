@@ -36,31 +36,26 @@
     font-weight: var(--normal);
 }
 
-/*
-v3's heading redesign: <h2> stops carrying the lead-paragraph look (SEE
-trumps/s-lead.postcss); every level below h1 shifts down to the next
-level's current look. Named per-level so h1-h6 and .h1-.h6 (SEE
-elements/headings--cms.postcss) share one definition instead of
-duplicating it.
-*/
+/* Shared by the native CMS heading elements and classes. */
 @define-mixin heading-1--cms {
     @mixin heading-1;
 }
 @define-mixin heading-2--cms {
-    @mixin heading-3;
+    font-size: var(--global-font-size--x-large);
+    font-weight: var(--black);
     color: inherit;
+    margin-bottom: 1rem;
 }
 @define-mixin heading-3--cms {
-    @mixin heading-4;
-    margin-top: 0;
-    margin-bottom: 0.5rem;
+    @mixin heading-3;
 }
 @define-mixin heading-4--cms {
     font-size: inherit;
-    font-weight: var(--medium);
+    font-weight: var(--bold);
 }
 @define-mixin heading-5--cms {
-    @mixin heading-6;
+    font-size: inherit;
+    font-weight: var(--medium);
 }
 @define-mixin heading-6--cms {
     @mixin heading-6;
