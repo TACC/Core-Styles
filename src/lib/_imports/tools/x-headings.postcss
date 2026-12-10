@@ -1,7 +1,9 @@
 @define-mixin heading {
     line-height: unset;
+    @mixin heading--margins-bootstrap;
+}
 
-    /* to mimic Bootstrap */
+@define-mixin heading--margins-bootstrap {
     margin-top: 0;
     margin-bottom: .5rem;
 }
