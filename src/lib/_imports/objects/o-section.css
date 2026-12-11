@@ -146,6 +146,7 @@
 /* Modifers: Style: Borders */
 
 /* To add border between same-style sections */
+:is(.o-section, .section):not(:--o-section--style, :--o-section--border) + :--o-section--light,
 :--o-section--light + :--o-section--light,
 :--o-section--accent + :--o-section--accent,
 :--o-section--muted + :--o-section--muted,

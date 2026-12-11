@@ -6,7 +6,14 @@
     <p>{{render '@o-section--usage'}}</p>
 </section>
 
-<h1>Paried Sections</h1>
+<h1>Adjacent Sections</h1>
+
+{{#if showPlainSection}}
+<section class="o-section">
+    <h2>Plain Section</h2>
+    <p>{{> @text-of-one-paragraph-with-actions }}</p>
+</section>
+{{/if}}
 
 <section class="o-section o-section--{{this._self.name}}">
     <h2>Section (First of a Pair)</h2>

@@ -11,6 +11,7 @@ variants:
     context:
       modifier: style-light
       shouldLoadCMS: true
+      showPlainSection: true
   - name: style-accent
     label: (Style) Accent
     context:
