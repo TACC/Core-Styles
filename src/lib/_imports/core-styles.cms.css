@@ -33,6 +33,7 @@
 /* COMPONENTS */
 @import url("./components/bootstrap.col.css");
 @import url("./components/bootstrap.modal--cms.css");
+@import url("./components/bootstrap.pagination--cms.css");
 @import url("./components/bootstrap.row.css");
 @import url("./components/c-content-block.css");
 @import url("./components/cortal.icon.css");
