@@ -8,6 +8,6 @@ These are global selectors to target common elements.
 Styleguide Tools.CustomSelectors.MultipleElements
 */
 @custom-selector :--action          button, a;
-@custom-selector :--main-content    [role="main"], main;
+@custom-selector :--main-content    [role="main"], main, :host;
 @custom-selector :--modal           .modal;
 @custom-selector :--heading         h1, h2, h3, h4, h5, h6;
