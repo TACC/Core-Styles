@@ -1,0 +1,42 @@
+<main>
+  <section>
+    <h2>Form field (input, then label)</h2>
+    <div class="c-form__field has-type-check c-checkbox">
+      <input type="checkbox" name="checking-out" id="checking-out-demo">
+      <label for="checking-out-demo">Checking out?</label>
+      <small class="c-form__help">Matches <code>c-form</code> checkbox field markup.</small>
+    </div>
+  </section>
+
+  <section>
+    <h2>Inline label wrapper</h2>
+    <label class="c-checkbox">
+      <input type="checkbox" name="subscribe">
+      Email me updates
+    </label>
+  </section>
+
+  <section>
+    <h2>Menu of checkboxes</h2>
+    <ul class="c-form__menu">
+      <li>
+        <label>
+          <input type="checkbox" class="c-checkbox__input" name="tags" value="a">
+          Option A
+        </label>
+      </li>
+      <li>
+        <label>
+          <input type="checkbox" class="c-checkbox__input" name="tags" value="b" checked>
+          Option B (checked)
+        </label>
+      </li>
+      <li>
+        <label>
+          <input type="checkbox" class="c-checkbox__input" name="tags" value="c" disabled>
+          Option C (disabled)
+        </label>
+      </li>
+    </ul>
+  </section>
+</main>
