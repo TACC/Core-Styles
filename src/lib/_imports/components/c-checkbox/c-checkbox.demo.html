@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>c-checkbox demo</title>
+  <link rel="stylesheet" href="../../../../../dist/core-styles.base.css">
+  <link rel="stylesheet" href="../../../../../dist/elements/form.css">
+  <link rel="stylesheet" href="../../../../../dist/components/c-form.css">
+  <link rel="stylesheet" href="../c-checkbox.css">
+  <style>
+    body {
+      font-family: var(--global-font-family--sans--portal);
+      margin: 2rem;
+      max-width: 40rem;
+    }
+    section {
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: var(--global-border--normal);
+    }
+    h1 { margin-top: 0; }
+    h2 { font-size: 1rem; margin-bottom: 1rem; }
+    .native-compare {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: flex-start;
+    }
+    .native-compare > div { min-width: 12rem; }
+  </style>
+</head>
+<body>
+  <h1><code>c-checkbox</code></h1>
+  <p>Native inputs only; styling is CSS. One indeterminate example uses a single script line (not part of the module).</p>
+
+  <section>
+    <h2>Custom vs browser default</h2>
+    <div class="native-compare">
+      <div class="c-form__field has-type-check c-checkbox">
+        <input type="checkbox" id="custom-1" checked>
+        <label for="custom-1">Custom (<code>.c-checkbox</code>)</label>
+      </div>
+      <div class="c-form__field has-type-check">
+        <input type="checkbox" id="native-1" checked>
+        <label for="native-1">Unstyled default</label>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2><code>c-form</code> field</h2>
+    <div class="c-form__field has-type-check c-checkbox">
+      <input type="checkbox" name="checking-out" id="checking-out">
+      <label for="checking-out">Checking out?</label>
+      <small class="c-form__help">After global form + <code>c-form</code> grid layout.</small>
+    </div>
+  </section>
+
+  <section>
+    <h2><code>label.c-checkbox</code></h2>
+    <label class="c-checkbox">
+      <input type="checkbox" name="subscribe">
+      Email me updates
+    </label>
+  </section>
+
+  <section>
+    <h2>States</h2>
+    <div class="c-form__field has-type-check c-checkbox">
+      <input type="checkbox" id="state-indet">
+      <label for="state-indet">Indeterminate (set via demo script)</label>
+    </div>
+    <div class="c-form__field has-type-check c-checkbox">
+      <input type="checkbox" id="state-disabled" disabled checked>
+      <label for="state-disabled">Disabled, checked</label>
+    </div>
+  </section>
+
+  <section>
+    <h2><code>c-form__menu</code></h2>
+    <ul class="c-form__menu">
+      <li>
+        <label>
+          <input type="checkbox" class="c-checkbox__input" name="tags" value="a">
+          Option A
+        </label>
+      </li>
+      <li>
+        <label>
+          <input type="checkbox" class="c-checkbox__input" name="tags" value="b" checked>
+          Option B
+        </label>
+      </li>
+    </ul>
+  </section>
+
+  <script>
+    document.getElementById('state-indet').indeterminate = true;
+  </script>
+</body>
+</html>
