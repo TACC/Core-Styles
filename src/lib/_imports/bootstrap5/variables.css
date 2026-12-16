@@ -15,4 +15,5 @@
   --bs-body-bg: var(--global-color-primary--xx-light);
 
   --bs-border-radius: 0;
+  --bs-border-color: var(--global-color-primary--normal);
 }
