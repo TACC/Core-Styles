@@ -1,0 +1,4 @@
+/* Bootstrap v5 Variables */
+.pagination {
+  --bs-pagination-active-bg: var(--global-color-accent--normal);
+}
