@@ -3,4 +3,5 @@
 
 @import url("./bootstrap5/variables.css");
 @import url("./bootstrap4/content/lead.css");
+@import url("./components/bootstrap.accordion.css");
 @import url("./bootstrap5/utilities/link.css");
