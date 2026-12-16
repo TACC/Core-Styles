@@ -1,4 +1,4 @@
-/* TACC/Core branding for Bootstrap accordion inside XRAS shadow roots (structure from the widget). */
+/* Bootstrap v5 Variables */
 .accordion {
   --bs-accordion-color: var(--global-color-primary--xx-dark);
   --bs-accordion-bg: var(--global-color-primary--xx-light);
