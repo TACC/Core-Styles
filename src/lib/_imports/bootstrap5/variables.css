@@ -1,5 +1,5 @@
 /* Map Bootstrap 5 component variables to Core-Styles globals (subset / XRAS embeds). */
-:where(:root, :host, .xras-snippet) {
+:root, :host {
   --bs-body-font-family: var(--global-font-family--sans);
   --bs-body-font-size: var(--global-font-size--medium);
   --bs-body-line-height: 1.6;
@@ -10,6 +10,7 @@
 
   --bs-primary-text-emphasis: var(--global-color-primary--xx-dark);
   --bs-primary-bg-subtle: var(--global-color-primary--x-light);
+  --bs-primary-rgb: 0, 51, 153;
 
   --bs-body-bg: var(--global-color-primary--xx-light);
 

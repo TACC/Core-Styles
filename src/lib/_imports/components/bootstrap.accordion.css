@@ -1,7 +1,4 @@
-@import url("../vendors/bootstrap5--collapse.css");
-@import url("../vendors/bootstrap5--accordion.css");
-
-/* TACC/Core branding; Bootstrap accordion structure stays in vendors/. */
+/* TACC/Core branding for Bootstrap accordion inside XRAS shadow roots (structure from the widget). */
 .accordion {
   --bs-accordion-color: var(--global-color-primary--xx-dark);
   --bs-accordion-bg: var(--global-color-primary--xx-light);
