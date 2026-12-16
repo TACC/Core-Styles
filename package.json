@@ -1,6 +1,6 @@
 {
   "name": "@tacc/core-styles",
-  "version": "2.59.4",
+  "version": "2.60.0",
   "publishConfig": {
     "access": "public"
   },
